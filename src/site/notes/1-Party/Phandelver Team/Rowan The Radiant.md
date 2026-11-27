@@ -1,11 +1,11 @@
 ---
-{"dg-publish":true,"permalink":"/1-party/phandelver-team/rowan-the-radiant/","tags":["player"],"created":"2026-07-29T22:16:14.006-04:00","updated":"2026-09-26T20:43:19.981-04:00","dg-note-properties":{"NoteIcon":"player","aliases":["Rowan"],"tags":["player"],"Player":"Mike","Role":"Player","Class":["[[3-Mechanics/CLI/classes/paladin-xphb|Paladin]]"],"Race":["Stone Goliath"],"level":1,"hp":12,"ac":19,"modifier":2,"Passive":12,"Status":"Active","PlayerKnownLanguages":["Dwarvish","Giant"],"faction_standing":{"Faction Name 1":1,"Faction Name 3":3},"spells":{"slots1":2}}}
+{"dg-publish":true,"permalink":"/1-party/phandelver-team/rowan-the-radiant/","tags":["player"],"created":"2026-07-29T22:16:14.006-04:00","updated":"2026-11-06T20:35:55.663-05:00","dg-note-properties":{"NoteIcon":"player","aliases":["Rowan"],"tags":["player"],"Player":"Mike","Role":"Player","Class":["[[3-Mechanics/CLI/classes/paladin-xphb|Paladin]]"],"Race":["Stone Goliath"],"level":3,"hp":12,"ac":19,"modifier":2,"Passive":12,"Status":"Active","PlayerKnownLanguages":["Dwarvish","Giant"],"faction_standing":{"Faction Name 1":1,"Faction Name 3":3},"spells":{"slots1":2}}}
 ---
 
 
 | Image               | Char Name         | Player Name    | Class         | Race         | Level         |
 | ------------------- | ----------------- | -------------- | ------------- | ------------ | ------------- |
-| ![Rowan.jpg\|200](/img/user/z_Assets/Rowan.jpg) | Rowan The Radiant | Mike | [[3-Mechanics/CLI/classes/paladin-xphb\|Paladin]] | Stone Goliath | 1 |
+| ![Rowan.jpg\|200](/img/user/z_Assets/Rowan.jpg) | Rowan The Radiant | Mike | [[3-Mechanics/CLI/classes/paladin-xphb\|Paladin]] | Stone Goliath | 3 |
 - **Stone's Endurance (Stone Giant).** When you take damage, you can take a [Reaction](app://obsidian.md/3-Mechanics/CLI/rules/variant-rules/reaction-xphb.md) to roll `1d12`. Add your Constitution modifier to the number rolled and reduce the damage by that total. (2x per long rest)
 
 ### Background
@@ -42,8 +42,9 @@ Before the two of you could begin that investigation, Sildar asked you to accomp
 | +2       | +4     | 12  |
 > [!hint | clean no-i]+ Spells
 >> [!column| 3 clean no-t]
->>> [!hint | bg-c-red]+ 1<sup>st</sup> level spells (`VIEW[{spells.slots1}]`/2) 
+>>> [!hint | bg-c-red]+ 1<sup>st</sup> level spells (`VIEW[{spells.slots1}]`/3) 
 >>> `INPUT[slider(minValue(0), maxValue(2), addLabels):spells.slots1]`
+>>> - [x] [[3-Mechanics/CLI/spells/bane-xphb\|Bane]]
 >>> - [ ] [[3-Mechanics/CLI/spells/bless-xphb\|Bless]]
 >>> - [ ] [[3-Mechanics/CLI/spells/ceremony-xge\|Ceremony]]
 >>> - [ ] [[3-Mechanics/CLI/spells/command-xphb\|Command]]
@@ -55,12 +56,13 @@ Before the two of you could begin that investigation, Sildar asked you to accomp
 >>> - [x] [[3-Mechanics/CLI/spells/divine-favor-xphb\|Divine Favor]]
 >>> - [x] [[3-Mechanics/CLI/spells/divine-smite-xphb\|Divine Smite]]
 >>> - [ ] [[3-Mechanics/CLI/spells/heroism-xphb\|Heroism]]
+>>> - [x] [[3-Mechanics/CLI/spells/hunters-mark-xphb\|Hunter's Mark]] (C)
 >>> - [ ] [[3-Mechanics/CLI/spells/protection-from-evil-and-good-xphb\|Protection from Evil and Good]]
 >>> - [ ] [[3-Mechanics/CLI/spells/purify-food-and-drink-xphb\|Purify Food and Drink]]
 >>> - [ ] [[3-Mechanics/CLI/spells/searing-smite-xphb\|Searing Smite]]
 >>> - [ ] [[3-Mechanics/CLI/spells/shield-of-faith-xphb\|Shield of Faith]]
 >>> - [x] [[3-Mechanics/CLI/spells/thunderous-smite-xphb\|Thunderous Smite]]
->>> - [ ] [[3-Mechanics/CLI/spells/wrathful-smite-xphb\|Wrathful Smite]]
+>>> - [x] [[3-Mechanics/CLI/spells/wrathful-smite-xphb\|Wrathful Smite]]
 
 ### Level 2
 - +6hp + CON

@@ -1,11 +1,11 @@
 ---
-{"dg-publish":true,"permalink":"/1-party/phandelver-team/brog-handsome-hammer/","tags":["player"],"created":"2026-07-31T21:34:03.864-04:00","updated":"2026-09-26T20:45:33.130-04:00","dg-note-properties":{"NoteIcon":"player","aliases":["Brog"],"tags":["player"],"Player":"Dave","Role":"Player","Class":["Artificer"],"Race":["Dwarf"],"level":1,"hp":12,"ac":16,"modifier":2,"Passive":9,"Status":"Active","PlayerKnownLanguages":["Dwarvish","Elvish"],"faction_standing":{"Faction Name 1":1,"Faction Name 3":3},"spells":{"slots1":2}}}
+{"dg-publish":true,"permalink":"/1-party/phandelver-team/brog-handsome-hammer/","tags":["player"],"created":"2026-07-31T21:34:03.864-04:00","updated":"2026-11-06T20:21:38.564-05:00","dg-note-properties":{"NoteIcon":"player","aliases":["Brog"],"tags":["player"],"Player":"Dave","Role":"Player","Class":["Artificer"],"Race":["Dwarf"],"level":0,"hp":12,"ac":16,"modifier":2,"Passive":9,"Status":"Active","PlayerKnownLanguages":["Dwarvish","Elvish"],"faction_standing":{"Faction Name 1":1,"Faction Name 3":3},"spells":{"slots1":2}}}
 ---
 
 
 | Image              | Char Name         | Player Name    | Class         | Race         | Level         |
 | ------------------ | ----------------- | -------------- | ------------- | ------------ | ------------- |
-| ![Brog.jpg\|200](/img/user/z_Assets/Brog.jpg) | Brog HandsomeHammer | Dave | Artificer | Dwarf | 1 |
+| ![Brog.jpg\|200](/img/user/z_Assets/Brog.jpg) | Brog HandsomeHammer | Dave | Artificer | Dwarf | `=this.level` |
 ### Background
 
 You’ve spent the last several years in Neverwinter apprenticing under the renowned gnome inventor **Professor Boddyknock Coppergear**. While many of the professor’s students were content learning established techniques, you quickly earned a reputation for obsessing over ancient dwarven schematics, forgotten magical engineering, and experimental designs that probably shouldn’t be attempted indoors.
@@ -49,11 +49,14 @@ Rather than celebrating your graduation, he quietly asks to speak with you in pr
 >>> -  [[3-Mechanics/CLI/spells/mage-hand-xphb\|Mage Hand]]
 >>> - [[3-Mechanics/CLI/spells/fire-bolt-xphb\|Fire Bolt]]
 >>
->>> [!hint | bg-c-red]+ 1<sup>st</sup> level spells (`VIEW[{spells.slots1}]`/2) 
+>>> [!hint | bg-c-red]+ 1<sup>st</sup> level spells (`VIEW[{spells.slots1}]`/3) 
 >>> `INPUT[slider(minValue(0), maxValue(2), addLabels):spells.slots1]`
 >>> - [x] [[3-Mechanics/CLI/spells/grease-xphb\|Grease]]
 >>> - [x] [[3-Mechanics/CLI/spells/cure-wounds-xphb\|Cure Wounds]]
->>
+>>> - [x] [[3-Mechanics/CLI/spells/jump-xphb\|Jump]]
+>>> - [x] [[3-Mechanics/CLI/spells/disguise-self-xphb\|Disguise Self]]
+>>> - [x] [[3-Mechanics/CLI/spells/heroism-xphb\|Heroism]] (C)
+
 ### Tinker's Magic
 As a Magic action while holding **Tinker’s Tools**, you can create one item in an unoccupied space within 5 feet of yourself, choosing the item from the following list:
 
