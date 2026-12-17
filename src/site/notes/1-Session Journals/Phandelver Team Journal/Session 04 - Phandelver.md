@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/1-session-journals/phandelver-team-journal/session-04-phandelver/","tags":["journal"],"created":"2026-11-26T20:44:33.208-05:00","updated":"2026-11-26T22:01:40.238-05:00","dg-note-properties":{"NoteIcon":"journal","aat-render-enabled":true,"fc-category":["Event Category 1"],"fc-display-name":null,"sessionstatus":["Occured"],"type":"Session Journal","sessionDate":"2026-11-06","players":4,"Status":["⏳"],"OneLiner":"The true identity of Glasstaff is revealed. The party confronts a necromancer and the banshee possessing Sister Garaele.","timelines":["journal"],"tags":["journal"]}}
+{"dg-publish":true,"permalink":"/1-session-journals/phandelver-team-journal/session-04-phandelver/","tags":["journal"],"created":"2026-11-26T20:44:33.208-05:00","updated":"2026-11-26T22:19:56.003-05:00","dg-note-properties":{"NoteIcon":"journal","aat-render-enabled":true,"fc-category":["Event Category 1"],"fc-display-name":null,"sessionstatus":["Occured"],"type":"Session Journal","sessionDate":"2026-11-06","players":4,"Status":["⏳"],"OneLiner":"The true identity of Glasstaff is revealed. The party confronts a necromancer and the banshee possessing Sister Garaele.","timelines":["journal"],"tags":["journal"]}}
 ---
 
 # # **Session 4: Secrets of the Past**
@@ -60,7 +60,7 @@ These four adventurers?
 
 The discussion did little to improve anyone’s opinion of Harbin.
 
-Eventually, Iarno was placed in the town jail to await trial. After some disagreement over who should take possession of his magical glass staff, the party agreed to leave it in Sister Garaele’s safekeeping.
+Eventually, Iarno was placed in the town jail to await trial. The last Redbrand Verren was unceremoniously kicked out of town. After some disagreement over who should take possession of his magical glass staff, the party agreed to leave it in Sister Garaele’s safekeeping.
 
 While visiting Garaele, the adventurers examined the magical items she had available for sale and learned a little more about the supernatural force that had been tormenting her.
 
