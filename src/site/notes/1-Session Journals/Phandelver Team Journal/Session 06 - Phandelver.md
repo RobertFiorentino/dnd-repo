@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/1-session-journals/phandelver-team-journal/session-06-phandelver/","tags":["journal"],"created":"2026-12-27T23:51:50.110-05:00","updated":"2026-12-28T12:12:59.028-05:00","dg-note-properties":{"NoteIcon":"journal","aat-render-enabled":true,"fc-category":["Event Category 1"],"fc-display-name":null,"sessionstatus":["Occured"],"type":"Session Journal","sessionDate":"2026-12-27","players":4,"Status":["⏳"],"OneLiner":"Brughor is dealt with, but a more difficult encounter awaited the party outside.","timelines":["journal"],"tags":["journal"]}}
+{"dg-publish":true,"permalink":"/1-session-journals/phandelver-team-journal/session-06-phandelver/","tags":["journal"],"created":"2026-12-27T23:51:50.110-05:00","updated":"2026-12-28T13:08:55.866-05:00","dg-note-properties":{"NoteIcon":"journal","aat-render-enabled":true,"fc-category":["Event Category 1"],"fc-display-name":null,"sessionstatus":["Occured"],"type":"Session Journal","sessionDate":"2026-12-27","players":4,"Status":["⏳"],"OneLiner":"Brughor is dealt with, but a more difficult encounter awaited the party outside.","timelines":["journal"],"tags":["journal"]}}
 ---
 
 # # Session 6: Sins of the Past
@@ -16,11 +16,11 @@ Brughor immediately recognized him.
 
 **"That guy killed Grinz!"**
 
-![Brughor_Death.png\|left\|300](/img/user/z_Assets/Brughor_Death.png)Whatever remained of the party's deception quickly gave way to combat.
+Whatever remained of the party's deception quickly gave way to combat.
 
 The adventurers made short work of the remaining orcs and their enormous ogre companion. Brughor, however, fought tooth and nail until the bitter end, refusing to surrender even as his followers fell around him.
 
-Eventually, an arrow from Dru left the orc captain slumped against the cavern wall.
+![Brughor_Death.png\|left\|300](/img/user/z_Assets/Brughor_Death.png)Eventually, an arrow from Dru left the orc captain slumped against the cavern wall.
 
 After years of wondering why his family had been slaughtered, Dru finally stood before one of the men responsible.
 
