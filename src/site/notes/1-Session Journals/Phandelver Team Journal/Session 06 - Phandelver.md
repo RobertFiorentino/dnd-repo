@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/1-session-journals/phandelver-team-journal/session-06-phandelver/","tags":["journal"],"created":"2026-12-27T23:51:50.110-05:00","updated":"2026-12-28T13:08:55.866-05:00","dg-note-properties":{"NoteIcon":"journal","aat-render-enabled":true,"fc-category":["Event Category 1"],"fc-display-name":null,"sessionstatus":["Occured"],"type":"Session Journal","sessionDate":"2026-12-27","players":4,"Status":["⏳"],"OneLiner":"Brughor is dealt with, but a more difficult encounter awaited the party outside.","timelines":["journal"],"tags":["journal"]}}
+{"dg-publish":true,"permalink":"/1-session-journals/phandelver-team-journal/session-06-phandelver/","tags":["journal"],"created":"2026-12-27T23:51:50.110-05:00","updated":"2026-12-28T13:09:54.331-05:00","dg-note-properties":{"NoteIcon":"journal","aat-render-enabled":true,"fc-category":["Event Category 1"],"fc-display-name":null,"sessionstatus":["Occured"],"type":"Session Journal","sessionDate":"2026-12-27","players":4,"Status":["⏳"],"OneLiner":"Brughor is dealt with, but a more difficult encounter awaited the party outside.","timelines":["journal"],"tags":["journal"]}}
 ---
 
 # # Session 6: Sins of the Past
@@ -28,7 +28,7 @@ He asked a simple question.
 
 "Why?"
 
-Brughor struggled to recall the particular massacre among the countless acts of violence he had committed over the years. Eventually, he remembered being paid by the Black Spider to recover maps, journals, and other documents connected to the ancient Phandelver Pact.
+Brughor struggled to recall the particular massacre among the countless acts of violence he had committed over the years. Eventually, he remembered being paid by the Black Spider to recover maps, journals, and other documents.
 
 His instructions had also been to eliminate those referred to as **"the descendants."**
 
