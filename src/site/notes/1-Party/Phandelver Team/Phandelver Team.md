@@ -4,6 +4,7 @@
 
 | Session                                                                                            | Summary                                                                                                                         |
 | -------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------- |
+| [[1-Session Journals/Phandelver Team Journal/Session 06 - Phandelver\|Session 06 - Phandelver]] | Brughor is dealt with, but a more difficult encounter awaited the party outside.                                                |
 | [[1-Session Journals/Phandelver Team Journal/Session 05 - Phandelver\|Session 05 - Phandelver]] | Sister Garaele is cured. Klarg's head reveals Cragmaw Castle. An unexpected alliance with a Necromancer. Assault on Wyvern Tor. |
 | [[1-Session Journals/Phandelver Team Journal/Session 04 - Phandelver\|Session 04 - Phandelver]] | The true identity of Glasstaff is revealed. The party confronts a necromancer and the banshee possessing Sister Garaele.        |
 | [[1-Session Journals/Phandelver Team Journal/Session 03 - Phandelver\|Session 03 - Phandelver]] | The party makes a peculiar alliance in the crypts beneath Phandalin as they seek to dismantle the Redbrands                     |
